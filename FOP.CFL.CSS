@@ -1,0 +1,731 @@
+.. ./ow1/FOP.CFL.CSS
+<style>
+
+/* =========================================================
+   ULTRA GLASSMORPHISM ERP DASHBOARD
+   FUTURISTIC / FINTECH / CYBER UI
+========================================================= */
+
+body{
+
+    margin:0;
+
+    font-family:Arial, sans-serif;
+
+    color:#ffffff;
+
+    background:
+        black url("back.png") center center / cover no-repeat;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+}
+
+/* =========================================================
+   MAIN WRAPPER
+========================================================= */
+
+#main-wrapper{
+
+    padding:14px;
+}
+
+/* =========================================================
+   GLOBAL GLASS PANELS
+========================================================= */
+
+#top-header,
+#filter-box1,
+#filter-box2,
+#filter-box3,
+#filter-box4,
+#kpi1,
+#kpi2,
+#kpi3,
+#kpi4,
+#kpi5,
+#table-section,
+#chart-box1,
+#chart-box2,
+#chart-box3,
+#chart-box4,
+#ai-box1,
+#ai-box2,
+#ai-box3,
+#ai-box4{
+
+    position:relative;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.10),
+            rgba(255,255,255,0.03)
+        );
+
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.45),
+        inset 0 1px 1px rgba(255,255,255,0.08),
+        inset 0 -1px 1px rgba(255,255,255,0.03),
+        0 0 25px rgba(0,229,255,0.06);
+
+    transition:0.35s ease;
+}
+
+/* =========================================================
+   GLOSSY REFLECTION
+========================================================= */
+
+#top-header:before,
+#filter-box1:before,
+#filter-box2:before,
+#filter-box3:before,
+#filter-box4:before,
+#kpi1:before,
+#kpi2:before,
+#kpi3:before,
+#kpi4:before,
+#kpi5:before,
+#table-section:before,
+#chart-box1:before,
+#chart-box2:before,
+#chart-box3:before,
+#chart-box4:before,
+#ai-box1:before,
+#ai-box2:before,
+#ai-box3:before,
+#ai-box4:before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-60px;
+    left:-40px;
+
+    width:160%;
+    height:120px;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(255,255,255,0.16),
+            rgba(255,255,255,0.04),
+            transparent
+        );
+
+    transform: rotate(-4deg);
+
+    pointer-events:none;
+}
+
+/* =========================================================
+   FLOATING HOVER EFFECT
+========================================================= */
+
+#top-header:hover,
+#filter-box1:hover,
+#filter-box2:hover,
+#filter-box3:hover,
+#filter-box4:hover,
+#kpi1:hover,
+#kpi2:hover,
+#kpi3:hover,
+#kpi4:hover,
+#kpi5:hover,
+#chart-box1:hover,
+#chart-box2:hover,
+#chart-box3:hover,
+#chart-box4:hover,
+#ai-box1:hover,
+#ai-box2:hover,
+#ai-box3:hover,
+#ai-box4:hover{
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 18px 50px rgba(0,0,0,0.50),
+        0 0 35px rgba(0,229,255,0.10);
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+#top-header{
+
+    padding:18px;
+    overflow:hidden;
+}
+
+#logo-box{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    float:left;
+
+    padding:10px 18px;
+
+    border-radius:14px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0,229,255,0.22),
+            rgba(0,140,255,0.10)
+        );
+
+    border:1px solid rgba(0,229,255,0.20);
+
+    color:#ffffff;
+
+    font-weight:bold;
+
+    letter-spacing:1px;
+
+    box-shadow:
+        0 0 25px rgba(0,229,255,0.18);
+
+    min-height:44px;
+}
+
+#logo-box img{
+
+    height:100%;
+
+    width:auto;
+
+    object-fit:contain;
+}
+
+#dashboard-title{
+
+    float:left;
+
+    margin-left:20px;
+    margin-top:8px;
+
+    font-size:26px;
+    font-weight:bold;
+
+    color:#ffffff;
+
+    letter-spacing:1px;
+
+    text-shadow:
+        0 0 18px rgba(0,229,255,0.25);
+}
+
+#header-right{
+
+    float:right;
+
+    margin-top:10px;
+
+    font-size:13px;
+
+    color:#c7d5e4;
+}
+
+/* =========================================================
+   FILTERS
+========================================================= */
+
+#filter-section{
+
+    margin-top:16px;
+    overflow:hidden;
+}
+
+#filter-box1,
+#filter-box2,
+#filter-box3,
+#filter-box4{
+
+    width:24%;
+    float:left;
+
+    margin-right:1.3%;
+
+    padding:16px;
+
+    box-sizing:border-box;
+}
+
+#filter-box4{
+
+    margin-right:0;
+}
+
+#filter-title{
+
+    font-size:12px;
+
+    color:#9fb0c7;
+
+    margin-bottom:8px;
+
+    letter-spacing:1px;
+}
+
+#filter-select{
+
+    width:100%;
+
+    padding:11px;
+
+    border-radius:14px;
+
+    background: rgba(255,255,255,0.06);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    color:#ffffff;
+
+    outline:none;
+
+    backdrop-filter: blur(10px);
+}
+
+/* =========================================================
+   KPI SECTION
+========================================================= */
+
+#kpi-row{
+
+    margin-top:16px;
+    overflow:hidden;
+}
+
+#kpi1,
+#kpi2,
+#kpi3,
+#kpi4,
+#kpi5{
+
+    width:19%;
+    float:left;
+
+    margin-right:1.25%;
+
+    padding:20px;
+
+    box-sizing:border-box;
+
+    min-height:150px;
+}
+
+#kpi5{
+
+    margin-right:0;
+}
+
+#kpi1{
+
+    border-top:3px solid #ffb100;
+}
+
+#kpi2{
+
+    border-top:3px solid #00e5ff;
+}
+
+#kpi3{
+
+    border-top:3px solid #9f6cff;
+}
+
+#kpi4{
+
+    border-top:3px solid #00ff88;
+}
+
+#kpi5{
+
+    border-top:3px solid #ff4d6d;
+}
+
+#kpi-title{
+
+    font-size:13px;
+
+    color:#c7d5e4;
+
+    margin-bottom:14px;
+}
+
+#kpi-value{
+
+    font-size:46px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    background:
+        linear-gradient(
+            to right,
+            #ffffff,
+            #8eeeff
+        );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    text-shadow:
+        0 0 25px rgba(0,229,255,0.20);
+}
+
+#kpi-sub{
+
+    margin-top:10px;
+
+    color:#9fb0c7;
+
+    font-size:13px;
+}
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+#section-title{
+
+    margin-top:26px;
+    margin-bottom:14px;
+
+    font-size:24px;
+    font-weight:bold;
+
+    color:#ffffff;
+
+    text-shadow:
+        0 0 15px rgba(0,229,255,0.20);
+}
+
+/* =========================================================
+   TABLE SECTION
+========================================================= */
+
+#table-section{
+
+    padding:20px;
+}
+
+#button-row{
+
+    text-align:right;
+
+    margin-bottom:16px;
+}
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+#btn-blue,
+#btn-orange{
+
+    border:none;
+
+    border-radius:16px;
+
+    padding:12px 24px;
+
+    color:#ffffff;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    backdrop-filter: blur(18px);
+}
+
+#btn-blue{
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(0,229,255,0.28),
+            rgba(0,140,255,0.16)
+        );
+
+    box-shadow:
+        0 0 25px rgba(0,229,255,0.18);
+}
+
+#btn-orange{
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,179,0,0.30),
+            rgba(255,120,0,0.16)
+        );
+
+    box-shadow:
+        0 0 25px rgba(255,179,0,0.18);
+}
+
+#btn-blue:hover,
+#btn-orange:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 0 35px rgba(255,255,255,0.12);
+}
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+#vehicle-table,
+#vehicleTable{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    table-layout:fixed;
+}
+
+#vehicle-table th,
+#vehicleTable th{
+
+    background: rgba(255,255,255,0.05);
+
+    color:#00e5ff;
+
+    padding:14px;
+
+    text-align:left;
+
+    font-size:13px;
+
+    border-bottom:1px solid rgba(255,255,255,0.08);
+    padding:10px;
+}
+
+#vehicle-table td,
+#vehicleTable td{
+
+    padding:10px;
+
+    border-bottom:1px solid rgba(255,255,255,0.05);
+
+    font-size:13px;
+
+    color:#dce7f5;
+}
+
+#vehicle-table tr:hover,
+#vehicleTable tr:hover{
+
+    background: rgba(0,229,255,0.06);
+}
+
+/* =========================================================
+   ANALYTICS
+========================================================= */
+
+#analytics-row{
+
+    margin-top:16px;
+
+    overflow:hidden;
+}
+
+#chart-box1,
+#chart-box2,
+#chart-box3,
+#chart-box4{
+
+    float:left;
+
+    padding:20px;
+
+    box-sizing:border-box;
+
+    min-height:320px;
+
+    width:calc(25% - 12px);
+
+    margin-right:16px;
+
+    margin-bottom:16px;
+}
+
+#chart-box1:nth-child(4n),
+#chart-box2:nth-child(4n),
+#chart-box3:nth-child(4n),
+#chart-box4:nth-child(4n){
+
+    margin-right:0;
+}
+
+#chart-title{
+
+    font-size:16px;
+
+    margin-bottom:14px;
+
+    color:#ffffff;
+
+    letter-spacing:1px;
+
+    text-shadow:
+        0 0 12px rgba(0,229,255,0.20);
+}
+
+/* =========================================================
+   AI SECTION
+========================================================= */
+
+#ai-row{
+
+    margin-top:16px;
+
+    overflow:hidden;
+}
+
+#ai-box1,
+#ai-box2,
+#ai-box3,
+#ai-box4{
+
+    width:23.5%;
+
+    float:left;
+
+    margin-right:2%;
+
+    padding:20px;
+
+    box-sizing:border-box;
+
+    min-height:240px;
+}
+
+#ai-box4{
+
+    margin-right:0;
+}
+
+#ai-title{
+
+    font-size:18px;
+
+    margin-bottom:12px;
+
+    font-weight:bold;
+}
+
+#ai-status{
+
+    display:inline-block;
+
+    padding:7px 14px;
+
+    border-radius:30px;
+
+    background: rgba(0,255,136,0.12);
+
+    border:1px solid rgba(0,255,136,0.20);
+
+    color:#4ade80;
+
+    font-size:12px;
+
+    margin-bottom:12px;
+
+    backdrop-filter: blur(12px);
+}
+
+#ai-alert{
+
+    margin-top:14px;
+
+    background: rgba(255,179,0,0.10);
+
+    border-left:4px solid #ffb100;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    font-size:13px;
+
+    color:#e3e8f0;
+}
+
+#ai-score{
+
+    font-size:48px;
+
+    font-weight:bold;
+
+    color:#00ff88;
+
+    text-shadow:
+        0 0 22px rgba(0,255,136,0.25);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media screen and (max-width:1024px){
+
+    #filter-box1,
+    #filter-box2,
+    #filter-box3,
+    #filter-box4,
+    #kpi1,
+    #kpi2,
+    #kpi3,
+    #kpi4,
+    #kpi5,
+    #chart-box1,
+    #chart-box2,
+    #chart-box3,
+    #ai-box1,
+    #ai-box2,
+    #ai-box3,
+    #ai-box4{
+
+        width:100%;
+
+        margin-right:0;
+
+        margin-bottom:14px;
+    }
+
+    #logo-box,
+    #dashboard-title,
+    #header-right{
+
+        float:none;
+
+        margin-left:0;
+    }
+}
+
+</style>

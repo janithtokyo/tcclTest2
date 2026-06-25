@@ -1,0 +1,506 @@
+... ./ow1/FOP.CFL.HTMLBODY
+<body>
+
+<div id="main-wrapper">
+
+    <!-- HEADER -->
+
+    <div id="top-header">
+
+        <div id="logo-box">
+            <img src="logo.png" alt="Logo">
+            
+        </div>
+
+        <div id="dashboard-title">
+            Vehicle Loading Dashboard
+        </div>
+
+        <div id="header-right">
+            OCTOBER 26, 2023 | 14:32:20 | ADMIN
+        </div>
+
+    </div>
+
+    <!-- FILTERS -->
+
+    <div id="filter-section">
+
+        <div id="filter-box1">
+
+            <div id="filter-title">
+                COMPANY
+            </div>
+
+            <select id="filter-select">
+                <option>All Companies</option>
+            </select>
+
+        </div>
+
+        <div id="filter-box2">
+
+            <div id="filter-title">
+                PROCESS TYPE
+            </div>
+
+            <select id="filter-select">
+                <option>All Types</option>
+            </select>
+
+        </div>
+
+        <div id="filter-box3">
+
+            <div id="filter-title">
+                VEHICLE STATUS
+            </div>
+
+            <select id="filter-select">
+                <option>All Statuses</option>
+            </select>
+
+        </div>
+
+        <div id="filter-box4">
+
+            <div id="filter-title">
+                DATE RANGE
+            </div>
+
+            <select id="filter-select">
+                <option>OCT 01 - OCT 26</option>
+            </select>
+
+        </div>
+
+    </div>
+
+    <!-- KPI -->
+
+    <div id="kpi-row">
+
+        <div id="kpi1">
+
+            <div id="kpi-title">
+                VEHICLE ENTRIES
+            </div>
+
+            <div id="kpi-value">
+                148
+            </div>
+
+            <div id="kpi-sub">
+                Pending transaction assignment
+            </div>
+
+        </div>
+
+        <div id="kpi2">
+
+            <div id="kpi-title">
+                TRANS. LINKED
+            </div>
+
+            <div id="kpi-value">
+                215
+            </div>
+
+            <div id="kpi-sub">
+                Awaiting loading call
+            </div>
+
+        </div>
+
+        <div id="kpi3">
+
+            <div id="kpi-title">
+                CALLED FOR LOADING
+            </div>
+
+            <div id="kpi-value">
+                98
+            </div>
+
+            <div id="kpi-sub">
+                Dock assignment completed
+            </div>
+
+        </div>
+
+        <div id="kpi4">
+
+            <div id="kpi-title">
+                LOADING STARTED
+            </div>
+
+            <div id="kpi-value">
+                312
+            </div>
+
+            <div id="kpi-sub">
+                Loading in progress
+            </div>
+
+        </div>
+
+        <div id="kpi5">
+
+            <div id="kpi-title">
+                LOADING COMPLETED
+            </div>
+
+            <div id="kpi-value">
+                227
+            </div>
+
+            <div id="kpi-sub">
+                Awaiting gate release
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- TABLE -->
+
+    <div id="section-title">
+        Vehicle Entry Card
+    </div>
+
+    <div id="table-section">
+
+        <div id="button-row">
+
+            <button id="btn-orange">
+                Call for Loading
+            </button>
+
+            <button id="btn-blue">
+                Send for Loading
+            </button>
+
+        </div>
+
+        <table id="vehicle-table">
+
+            <tr>
+                <th>Select</th>
+                <th>Vehicle No</th>
+                <th>Company</th>
+                <th>Transaction Type</th>
+                <th>Transaction No</th>
+                <th>Product</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>NPLP2365</td>
+                <td>tcclLive</td>
+                <td>Purchasing</td>
+                <td>409832</td>
+                <td>Nippon BHC 50Kg Bag Cement</td>
+                <td>Waiting for Loading</td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox"></td>
+                <td>EPLM3778</td>
+                <td>tcclLive</td>
+                <td>Purchasing</td>
+                <td>409691</td>
+                <td>Samudra OPC 50Kg Bag Cement</td>
+                <td>Dock Assigned</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <!-- ANALYTICS -->
+
+    <div id="analytics-row">
+
+        <div id="chart-box1">
+
+            <div id="chart-title">
+                VEHICLE PROCESSING TREND
+                <div id="fake-chart">
+
+<svg width="100%" height="220" viewBox="0 0 600 220" preserveAspectRatio="none">
+
+    <!-- GRID LINES -->
+
+    <line x1="0" y1="40" x2="600" y2="40" stroke="rgba(255,255,255,0.08)" />
+    <line x1="0" y1="80" x2="600" y2="80" stroke="rgba(255,255,255,0.08)" />
+    <line x1="0" y1="120" x2="600" y2="120" stroke="rgba(255,255,255,0.08)" />
+    <line x1="0" y1="160" x2="600" y2="160" stroke="rgba(255,255,255,0.08)" />
+    <line x1="0" y1="200" x2="600" y2="200" stroke="rgba(255,255,255,0.08)" />
+
+    <!-- AREA -->
+
+    <path
+        d="
+        M 0 180
+        L 60 160
+        L 120 150
+        L 180 130
+        L 240 145
+        L 300 100
+        L 360 110
+        L 420 70
+        L 480 90
+        L 540 50
+        L 600 30
+        L 600 220
+        L 0 220
+        Z
+        "
+        fill="rgba(45,156,255,0.18)"
+    />
+
+    <!-- LINE -->
+
+    <polyline
+        fill="none"
+        stroke="#2d9cff"
+        stroke-width="4"
+        points="
+        0,180
+        60,160
+        120,150
+        180,130
+        240,145
+        300,100
+        360,110
+        420,70
+        480,90
+        540,50
+        600,30
+        "
+    />
+
+    <!-- DOTS -->
+
+    <circle cx="60" cy="160" r="5" fill="#2d9cff"/>
+    <circle cx="120" cy="150" r="5" fill="#2d9cff"/>
+    <circle cx="180" cy="130" r="5" fill="#2d9cff"/>
+    <circle cx="240" cy="145" r="5" fill="#2d9cff"/>
+    <circle cx="300" cy="100" r="5" fill="#2d9cff"/>
+    <circle cx="360" cy="110" r="5" fill="#2d9cff"/>
+    <circle cx="420" cy="70" r="5" fill="#2d9cff"/>
+    <circle cx="480" cy="90" r="5" fill="#2d9cff"/>
+    <circle cx="540" cy="50" r="5" fill="#2d9cff"/>
+
+    <!-- LABELS -->
+
+    <text x="10" y="210" fill="#8fa6c3" font-size="11">08AM</text>
+    <text x="110" y="210" fill="#8fa6c3" font-size="11">10AM</text>
+    <text x="220" y="210" fill="#8fa6c3" font-size="11">12PM</text>
+    <text x="330" y="210" fill="#8fa6c3" font-size="11">02PM</text>
+    <text x="440" y="210" fill="#8fa6c3" font-size="11">04PM</text>
+    <text x="540" y="210" fill="#8fa6c3" font-size="11">06PM</text>
+
+</svg>
+
+</div>
+            </div>
+
+            <div id="fake-chart"></div>
+
+        </div>
+
+        <div id="chart-box2">
+
+            <div id="chart-title">
+                VEHICLE COUNT BY PROCESS
+            </div>
+
+            <div id="donutChart"></div>
+
+        </div>
+
+        <div id="chart-box3">
+
+            <div id="chart-title">
+                PROCESSING ANALYSIS 1
+            </div>
+
+            <div id="fake-chart"></div>
+
+        </div>
+
+        <div id="chart-box4">
+
+            <div id="chart-title">
+                PROCESSING ANALYSIS 2
+            </div>
+
+            <div id="fake-chart"></div>
+
+        </div>
+
+    </div>
+
+    <!-- VEHICLE ENTRY LOG SECTION -->
+
+    <div id="section-title">
+        VEHICLE ENTRY LOG
+    </div>
+
+    <div id="table-section">
+
+        <table id="vehicleTable">
+            <tr>
+                <th>Vehicle No</th>
+                <th>Company</th>
+                <th>Transaction Type</th>
+                <th>Transaction No</th>
+                <th>Product</th>
+            </tr>
+
+            <tr>
+                <td>NPLP2365</td>
+                <td>tcclLive</td>
+                <td>Purchasing</td>
+                <td>409832</td>
+                <td>Nippon BHC 50Kg Bag Cement</td>
+            </tr>
+
+            <tr>
+                <td>EPLM3778</td>
+                <td>tcclLive</td>
+                <td>Sales</td>
+                <td>409691</td>
+                <td>Samudra OPC 50Kg Bag Cement</td>
+            </tr>
+
+            <tr>
+                <td>EPLM3779</td>
+                <td>tcclLive</td>
+                <td>Purchasing</td>
+                <td>409692</td>
+                <td>Samudra OPC 50Kg Bag Cement</td>
+            </tr>
+
+            <tr>
+                <td>EPLM3780</td>
+                <td>teclLive</td>
+                <td>BLN</td>
+                <td>409693</td>
+                <td>Samudra OPC 50Kg Bag Cement</td>
+            </tr>
+
+            <tr>
+                <td>EPLM3781</td>
+                <td>teclLive</td>
+                <td>Purchasing</td>
+                <td>409694</td>
+                <td>Samudra OPC 50Kg Bag Cement</td>
+            </tr>
+
+            <tr>
+                <td>EPLM3782</td>
+                <td>teclLive</td>
+                <td>Sales</td>
+                <td>409695</td>
+                <td>Samudra OPC 50Kg Bag Cement</td>
+            </tr>
+
+            <tr>
+                <td>EPLM3783</td>
+                <td>tcclLive</td>
+                <td>BLN</td>
+                <td>409696</td>
+                <td>Samudra OPC 50Kg Bag Cement</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <!-- AI SECTION -->
+
+    <div id="section-title">
+        AI Decision Support & Smart Recommendations
+    </div>
+
+    <div id="ai-row">
+
+        <div id="ai-box1">
+
+            <div id="ai-title">
+                AI Queue Prediction
+            </div>
+
+            <div id="ai-status">
+                AI Monitoring Active
+            </div>
+
+            <p>
+                Predicted congestion at Loading Bays 7-10 within the next 45 minutes.
+            </p>
+
+            <div id="ai-alert">
+                Redirect vehicles to Bays 11-15.
+            </div>
+
+        </div>
+
+        <div id="ai-box2">
+
+            <div id="ai-title">
+                Loading Efficiency
+            </div>
+
+            <div id="ai-score">
+                82%
+            </div>
+
+            <p>
+                Efficiency improved by 9% this week.
+            </p>
+
+        </div>
+
+        <div id="ai-box3">
+
+            <div id="ai-title">
+                Delay Risk Detection
+            </div>
+
+            <div id="ai-status">
+                3 Vehicles at Risk
+            </div>
+
+            <p>
+                ERP transaction linkage delays detected.
+            </p>
+
+            <div id="ai-alert">
+                Prioritize document verification.
+            </div>
+
+        </div>
+
+        <div id="ai-box4">
+
+            <div id="ai-title">
+                Predictive Dispatch
+            </div>
+
+            <p>
+                Recommended dispatch window: 3 PM - 5 PM
+            </p>
+
+            <div id="ai-alert">
+                Estimated congestion reduction: 14%
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>

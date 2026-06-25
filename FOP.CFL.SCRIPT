@@ -1,0 +1,96 @@
+... ./ow1/FOP.CFL.SCRIPT
+<script>
+function buildDonutFromTable() {
+
+    let table = document.getElementById("vehicleTable");
+    let rows = table.getElementsByTagName("tr");
+
+    let counts = {};
+
+    // read table (skip header row)
+    for (let i = 1; i < rows.length; i++) {
+
+        let cols = rows[i].getElementsByTagName("td");
+        if (cols.length === 0) continue;
+
+        let type = cols[2].innerText.trim(); // Transaction Type
+
+        counts[type] = (counts[type] || 0) + 1;
+    }
+
+    let colors = {
+        "Purchasing": "#00e5ff",
+        "Sales": "#00ff88",
+        "BLN": "#ffb300"
+    };
+
+    let total = Object.values(counts).reduce((a, b) => a + b, 0);
+
+    let r = 70;
+    let cx = 100, cy = 100;
+    let circumference = 2 * Math.PI * r;
+
+    let svg = `
+    <div style="display:flex;align-items:center;gap:20px;">
+    
+    <svg viewBox="0 0 200 200" width="260" height="260">
+    
+        <circle cx="${cx}" cy="${cy}" r="${r}"
+            fill="none"
+            stroke="#1b2c44"
+            stroke-width="18"/>
+    `;
+
+    let offset = 0;
+
+    // legend HTML
+    let legend = `<div style="color:#cfe6ff;font-family:Arial;font-size:13px;">`;
+
+    for (let key in counts) {
+
+        let value = counts[key];
+        let percent = ((value / total) * 100).toFixed(1);
+
+        let dash = (value / total) * circumference;
+        let color = colors[key] || "#888";
+
+        // donut segment
+        svg += `
+        <circle cx="${cx}" cy="${cy}" r="${r}"
+            fill="none"
+            stroke="${color}"
+            stroke-width="18"
+            stroke-dasharray="${dash} ${circumference}"
+            stroke-dashoffset="-${offset}"
+            transform="rotate(-90 ${cx} ${cy})"/>
+        `;
+
+        offset += dash;
+
+        // legend line
+        legend += `
+            <div style="margin:6px 0;display:flex;align-items:center;gap:8px;">
+                <div style="width:10px;height:10px;background:${color};border-radius:2px;"></div>
+                <div>${key} - <b>${percent}%</b></div>
+            </div>
+        `;
+    }
+
+    svg += `
+        <text x="100" y="95" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">
+            VEHICLE
+        </text>
+        <text x="100" y="115" text-anchor="middle" fill="#8fa6c3" font-size="12">
+            PROCESS
+        </text>
+    </svg>
+
+    ${legend}
+    </div>
+    `;
+
+    document.getElementById("donutChart").innerHTML = svg;
+}
+
+window.onload = buildDonutFromTable;
+</script>

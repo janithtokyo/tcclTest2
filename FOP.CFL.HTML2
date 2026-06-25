@@ -1,0 +1,31 @@
+        .. ./ow1/FOP.CFL.HTML2
+.type text xtBodyDatei
+.FORMULA T|ylineedp    = 'T|versionneu'
+.FORMULA        T|xtfile        ="./ow1/HTML"+'T|ylineedp'
+.ASSIGN  G|neuespassw = "26"
+...	
+.FORMULA T|EDPF    = "./rmtmp/JNMTESTXXX"+'T|ylineedp'
+.input DATEI.F
+.OUTPUT NEW 'T|EDPF'
+................
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cement Loading Dashboard</title>
+.input "./ow1/FOP.CFL.SCRIPT"
+.input "./ow1/FOP.CFL.CSS"
+..
+</head>
+
+.input "./ow1/FOP.CFL.HTMLBODY"
+</html>
+
+
+................
+.type text cmd
+.for t|cmd="cp "+'T|EDPF'+" win/browser/CFL1.html"
+.system 't|cmd' background
+.fo m|yview1 = "file://///erpdev/tcclTest2/browser/CFL1.html"
+.con
